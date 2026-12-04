@@ -1,7 +1,7 @@
 {
   "header": {
     "title": "Event Details: f379a0bf-b018-4ce9-b840-26d1af0fe4b6",
-    "generated_time": "2026-12-03T22:14:31.019155676Z",
+    "generated_time": "2026-12-04T11:39:40.068906736Z",
     "url": "/affiliates/v1/racing/events/f379a0bf-b018-4ce9-b840-26d1af0fe4b6?enc=json&include_form=true&include_odds=true&include_flucs=true&include_speedmap=true&include_past_performances=true&include_form_indicators=true&include_jockey_stats=true&include_trainer_stats=true"
   },
   "params": {
@@ -35,7 +35,7 @@
       "country": "AUS",
       "state": "WA",
       "distance": 400,
-      "weather": "",
+      "weather": "Fine",
       "form_guide": "",
       "comment": "GOLD SMIRCH (4) turned in a plain performance last time when seventh at this track over 300m behind Night Lighter (17.51) in a OPEN. Was a winner the start prior. Boasts a strong record from this draw with four wins and two minor placings from eight starts. Rates on top in this line up. ASTON BRADLEY (1) was racing in great form recording two on end before he collided in the run and placed in a Free For All at this track (27.57). Leading player again. MOO MOVE (2) is progressing well and looks close to another win after hitting the frame from Box 2 last run (22.54) at this track. Has a solid record from this box including two wins and a minor placing. Leading chance. SUNSET GODDESS (7) hit the frame latest (28.01) when third at this track in a Free For All. Has already won two times from this draw.",
       "silk_base_url": "drr38safykj6s.cloudfront.net",
@@ -90,8 +90,8 @@
       "gear": "",
       "best_time": "22.19",
       "odds": {
-        "fixed_win": 3.3,
-        "fixed_place": 1.85
+        "fixed_win": 3,
+        "fixed_place": 1.75
       },
       "scratch_time": 0,
       "barrier": 7,
@@ -147,8 +147,8 @@
         "gear": "",
         "best_time": "22.64",
         "odds": {
-          "fixed_win": 6.5,
-          "fixed_place": 2.8
+          "fixed_win": 6,
+          "fixed_place": 2.7
         },
         "scratch_time": 0,
         "barrier": 1,
@@ -189,7 +189,12 @@
         "trainer_location": "BARRAGUP",
         "meta": null,
         "flucs": [
-          6.5
+          7,
+          7.5,
+          8,
+          7,
+          6.5,
+          6
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -199,8 +204,28 @@
         "flucs_with_timestamp": {
           "last_six": [
             {
-              "timestamp": "2026-12-03T22:11:55.909622031Z",
+              "timestamp": "2026-12-04T02:30:32.112719029Z",
+              "fluc": 7
+            },
+            {
+              "timestamp": "2026-12-04T02:32:24.11201575Z",
+              "fluc": 7.5
+            },
+            {
+              "timestamp": "2026-12-04T02:38:26.713764923Z",
+              "fluc": 8
+            },
+            {
+              "timestamp": "2026-12-04T06:04:43.407896326Z",
+              "fluc": 7
+            },
+            {
+              "timestamp": "2026-12-04T06:05:28.916402548Z",
               "fluc": 6.5
+            },
+            {
+              "timestamp": "2026-12-04T09:04:43.714697502Z",
+              "fluc": 6
             }
           ],
           "open": {
@@ -208,12 +233,12 @@
             "fluc": 6.5
           },
           "high": {
-            "timestamp": "2026-12-03T22:11:55.909622031Z",
-            "fluc": 6.5
+            "timestamp": "2026-12-04T02:38:26.713764923Z",
+            "fluc": 8
           },
           "low": {
-            "timestamp": "2026-12-03T22:11:55.909622031Z",
-            "fluc": 6.5
+            "timestamp": "2026-12-04T09:04:43.714697502Z",
+            "fluc": 6
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -230,8 +255,8 @@
         "gear": "",
         "best_time": "22.42",
         "odds": {
-          "fixed_win": 4,
-          "fixed_place": 2.1
+          "fixed_win": 4.4,
+          "fixed_place": 2.2
         },
         "scratch_time": 0,
         "barrier": 2,
@@ -279,7 +304,11 @@
         "trainer_location": "NAMBEELUP",
         "meta": null,
         "flucs": [
-          4
+          4,
+          3.9,
+          4,
+          4.2,
+          4.4
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -291,6 +320,22 @@
             {
               "timestamp": "2026-12-03T22:11:55.90962304Z",
               "fluc": 4
+            },
+            {
+              "timestamp": "2026-12-04T02:30:53.809555915Z",
+              "fluc": 3.9
+            },
+            {
+              "timestamp": "2026-12-04T02:31:32.313880898Z",
+              "fluc": 4
+            },
+            {
+              "timestamp": "2026-12-04T02:32:24.11200772Z",
+              "fluc": 4.2
+            },
+            {
+              "timestamp": "2026-12-04T06:04:43.407880593Z",
+              "fluc": 4.4
             }
           ],
           "open": {
@@ -298,12 +343,12 @@
             "fluc": 4
           },
           "high": {
-            "timestamp": "2026-12-03T22:11:55.90962304Z",
-            "fluc": 4
+            "timestamp": "2026-12-04T06:04:43.407880593Z",
+            "fluc": 4.4
           },
           "low": {
-            "timestamp": "2026-12-03T22:11:55.90962304Z",
-            "fluc": 4
+            "timestamp": "2026-12-04T02:30:53.809555915Z",
+            "fluc": 3.9
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -340,7 +385,7 @@
         "allowance_weight": "",
         "owners": "",
         "country": "",
-        "trainer_name": "",
+        "trainer_name": "No Trainer",
         "last_twenty_starts": "",
         "sire": "",
         "dam": "",
@@ -392,8 +437,8 @@
         "gear": "",
         "best_time": "22.25",
         "odds": {
-          "fixed_win": 4.4,
-          "fixed_place": 2.2
+          "fixed_win": 6,
+          "fixed_place": 2.7
         },
         "scratch_time": 0,
         "barrier": 4,
@@ -447,7 +492,12 @@
         "trainer_location": "NAMBEELUP",
         "meta": null,
         "flucs": [
-          4.4
+          4.4,
+          4.6,
+          4.8,
+          5,
+          5.5,
+          6
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -459,6 +509,26 @@
             {
               "timestamp": "2026-12-03T22:11:55.909630285Z",
               "fluc": 4.4
+            },
+            {
+              "timestamp": "2026-12-04T02:30:32.112738854Z",
+              "fluc": 4.6
+            },
+            {
+              "timestamp": "2026-12-04T02:32:24.112029268Z",
+              "fluc": 4.8
+            },
+            {
+              "timestamp": "2026-12-04T02:36:31.912807048Z",
+              "fluc": 5
+            },
+            {
+              "timestamp": "2026-12-04T06:09:47.914674307Z",
+              "fluc": 5.5
+            },
+            {
+              "timestamp": "2026-12-04T09:12:17.313607101Z",
+              "fluc": 6
             }
           ],
           "open": {
@@ -466,8 +536,8 @@
             "fluc": 4.4
           },
           "high": {
-            "timestamp": "2026-12-03T22:11:55.909630285Z",
-            "fluc": 4.4
+            "timestamp": "2026-12-04T09:12:17.313607101Z",
+            "fluc": 6
           },
           "low": {
             "timestamp": "2026-12-03T22:11:55.909630285Z",
@@ -591,7 +661,7 @@
         "allowance_weight": "",
         "owners": "",
         "country": "",
-        "trainer_name": "",
+        "trainer_name": "No Trainer",
         "last_twenty_starts": "",
         "sire": "",
         "dam": "",
@@ -643,8 +713,8 @@
         "gear": "",
         "best_time": "22.19",
         "odds": {
-          "fixed_win": 3.3,
-          "fixed_place": 1.85
+          "fixed_win": 3,
+          "fixed_place": 1.75
         },
         "scratch_time": 0,
         "barrier": 7,
@@ -693,7 +763,11 @@
         "meta": null,
         "flucs": [
           3.4,
-          3.3
+          3.3,
+          3.1,
+          3,
+          2.9,
+          3
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -709,6 +783,22 @@
             {
               "timestamp": "2026-12-03T22:13:21.959328617Z",
               "fluc": 3.3
+            },
+            {
+              "timestamp": "2026-12-04T02:29:44.616882193Z",
+              "fluc": 3.1
+            },
+            {
+              "timestamp": "2026-12-04T02:30:53.809504079Z",
+              "fluc": 3
+            },
+            {
+              "timestamp": "2026-12-04T02:32:24.111997898Z",
+              "fluc": 2.9
+            },
+            {
+              "timestamp": "2026-12-04T02:36:31.912786229Z",
+              "fluc": 3
             }
           ],
           "open": {
@@ -720,8 +810,8 @@
             "fluc": 3.4
           },
           "low": {
-            "timestamp": "2026-12-03T22:13:21.959328617Z",
-            "fluc": 3.3
+            "timestamp": "2026-12-04T02:32:24.111997898Z",
+            "fluc": 2.9
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -738,8 +828,8 @@
         "gear": "",
         "best_time": "22.24",
         "odds": {
-          "fixed_win": 6,
-          "fixed_place": 2.7
+          "fixed_win": 5,
+          "fixed_place": 2.4
         },
         "scratch_time": 0,
         "barrier": 8,
@@ -780,7 +870,10 @@
         "trainer_location": "NAMBEELUP",
         "meta": null,
         "flucs": [
-          6
+          6,
+          6.5,
+          5.5,
+          5
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -792,6 +885,18 @@
             {
               "timestamp": "2026-12-03T22:11:55.909655746Z",
               "fluc": 6
+            },
+            {
+              "timestamp": "2026-12-04T02:30:32.112723318Z",
+              "fluc": 6.5
+            },
+            {
+              "timestamp": "2026-12-04T02:31:04.069163348Z",
+              "fluc": 5.5
+            },
+            {
+              "timestamp": "2026-12-04T02:36:55.709524044Z",
+              "fluc": 5
             }
           ],
           "open": {
@@ -799,12 +904,12 @@
             "fluc": 6
           },
           "high": {
-            "timestamp": "2026-12-03T22:11:55.909655746Z",
-            "fluc": 6
+            "timestamp": "2026-12-04T02:30:32.112723318Z",
+            "fluc": 6.5
           },
           "low": {
-            "timestamp": "2026-12-03T22:11:55.909655746Z",
-            "fluc": 6
+            "timestamp": "2026-12-04T02:36:55.709524044Z",
+            "fluc": 5
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -823,8 +928,8 @@
       "gear": "",
       "best_time": "22.19",
       "odds": {
-        "fixed_win": 3.3,
-        "fixed_place": 1.85
+        "fixed_win": 3,
+        "fixed_place": 1.75
       },
       "scratch_time": 0,
       "barrier": 7,

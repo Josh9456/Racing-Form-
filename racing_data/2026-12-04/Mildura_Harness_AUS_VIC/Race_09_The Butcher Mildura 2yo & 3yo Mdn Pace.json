@@ -1,7 +1,7 @@
 {
   "header": {
     "title": "Event Details: 2d90e7df-3657-4539-ac7c-28779418fa13",
-    "generated_time": "2026-12-03T22:15:25.33095517Z",
+    "generated_time": "2026-12-04T11:40:36.415280067Z",
     "url": "/affiliates/v1/racing/events/2d90e7df-3657-4539-ac7c-28779418fa13?enc=json&include_form=true&include_odds=true&include_flucs=true&include_speedmap=true&include_past_performances=true&include_form_indicators=true&include_jockey_stats=true&include_trainer_stats=true"
   },
   "params": {
@@ -23,19 +23,19 @@
       "meeting_name": "Mildura",
       "display_meeting_name": "bet365 Mildura",
       "meeting_id": "e0f7d1ec-419f-5316-8f35-31958c9ac62c",
-      "status": "Open",
+      "status": "Interim",
       "description": "The Butcher Mildura 2yo & 3yo Mdn Pace",
       "advertised_start": 1796384160,
-      "actual_start": 1796384160,
+      "actual_start": 1796384244,
       "advertised_start_string": "2026-12-04 11:36:00 +0000 UTC",
-      "actual_start_string": "2026-12-04 11:36:00 +0000 UTC",
+      "actual_start_string": "2026-12-04 11:37:24 +0000 UTC",
       "race_number": 9,
       "type": "H",
       "start_type": "Mobile",
       "country": "AUS",
       "state": "VIC",
       "distance": 1790,
-      "weather": "Cloudy",
+      "weather": "FINE",
       "form_guide": "",
       "comment": "SHORE BET (6) resumes from a spell of four months after closing off last campaign in good form, the last run being a solid second over 1660m at Hamilton. Expecting a bright start to the campaign. BETTY CAROLINE (4) found one better two runs back then things went sour last time when she broke and finished 15 metres back in sixth over 1790m at this track. Only needs to get things right to be in contention. MADDISONS SECRET (7) is a three-year-old filly from the P C Bain stable on debut. Drawn to enjoy a cosy run but might need things to go her way at some stage. Was not far away in a recent trial. Will be ready to run a big race. MY ULTIMATE MATEO (2) is in the mix at his first run since finishing fifth over 1609m at Charlton five months ago.",
       "silk_base_url": "drr38safykj6s.cloudfront.net",
@@ -68,7 +68,7 @@
         "6c0186de-3a2d-4679-b4c1-2cbc8e4c5796",
         "fd833328-87f4-4423-80e8-86791f5dd127",
         "6f17ea13-cb6f-4bb3-bd10-73a1cecdc29b",
-        "4c52a60e-4b20-4c3f-8f27-c4afca29b22e"
+        "968ca5ca-3976-4903-9af3-0b7236364add"
       ],
       "rail_position": "",
       "group": "",
@@ -87,6 +87,16 @@
       },
       "track_home_straight": 0
     },
+    "results": [
+      {
+        "position": 1,
+        "name": "Shore Bet",
+        "barrier": 5,
+        "runner_number": 6,
+        "margin_length": 0,
+        "entrant_id": "6c0186de-3a2d-4679-b4c1-2cbc8e4c5796"
+      }
+    ],
     "favourite": {
       "entrant_id": "6c0186de-3a2d-4679-b4c1-2cbc8e4c5796",
       "market_name": "Final Field",
@@ -95,8 +105,8 @@
       "is_scratched": false,
       "gear": "",
       "odds": {
-        "fixed_win": 2.25,
-        "fixed_place": 1.4
+        "fixed_win": 1.8,
+        "fixed_place": 1.24
       },
       "scratch_time": 0,
       "barrier": 5,
@@ -145,8 +155,8 @@
         "is_scratched": false,
         "gear": "",
         "odds": {
-          "fixed_win": 41,
-          "fixed_place": 9.5
+          "fixed_win": 61,
+          "fixed_place": 12
         },
         "scratch_time": 0,
         "barrier": 1,
@@ -188,7 +198,10 @@
         "trainer_location": "Merbein South",
         "meta": null,
         "flucs": [
-          41
+          41,
+          91,
+          51,
+          61
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -200,6 +213,18 @@
             {
               "timestamp": "2026-12-03T21:07:19.960197699Z",
               "fluc": 41
+            },
+            {
+              "timestamp": "2026-12-04T11:29:34.912724726Z",
+              "fluc": 91
+            },
+            {
+              "timestamp": "2026-12-04T11:32:53.708227177Z",
+              "fluc": 51
+            },
+            {
+              "timestamp": "2026-12-04T11:37:21.113930512Z",
+              "fluc": 61
             }
           ],
           "open": {
@@ -207,8 +232,8 @@
             "fluc": 41
           },
           "high": {
-            "timestamp": "2026-12-03T21:07:19.960197699Z",
-            "fluc": 41
+            "timestamp": "2026-12-04T11:29:34.912724726Z",
+            "fluc": 91
           },
           "low": {
             "timestamp": "2026-12-03T21:07:19.960197699Z",
@@ -228,8 +253,8 @@
         "is_scratched": false,
         "gear": "[Spreader Breastplate (Single Leg) ON]",
         "odds": {
-          "fixed_win": 6.5,
-          "fixed_place": 2.7
+          "fixed_win": 4,
+          "fixed_place": 1.85
         },
         "scratch_time": 0,
         "barrier": 2,
@@ -271,7 +296,9 @@
         "trainer_location": "Junortoun",
         "meta": null,
         "flucs": [
-          6.5
+          6.5,
+          6,
+          4
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -283,6 +310,14 @@
             {
               "timestamp": "2026-12-03T21:07:19.960216387Z",
               "fluc": 6.5
+            },
+            {
+              "timestamp": "2026-12-04T11:29:16.062903543Z",
+              "fluc": 6
+            },
+            {
+              "timestamp": "2026-12-04T11:37:12.166890855Z",
+              "fluc": 4
             }
           ],
           "open": {
@@ -294,8 +329,8 @@
             "fluc": 6.5
           },
           "low": {
-            "timestamp": "2026-12-03T21:07:19.960216387Z",
-            "fluc": 6.5
+            "timestamp": "2026-12-04T11:37:12.166890855Z",
+            "fluc": 4
           },
           "nine_am": {
             "timestamp": "2026-12-03T21:07:19.960216387Z",
@@ -311,8 +346,8 @@
         "is_scratched": false,
         "gear": "",
         "odds": {
-          "fixed_win": 7.5,
-          "fixed_place": 3
+          "fixed_win": 13,
+          "fixed_place": 4.2
         },
         "scratch_time": 0,
         "barrier": 3,
@@ -354,7 +389,9 @@
         "trainer_location": "Mildura",
         "meta": null,
         "flucs": [
-          7.5
+          7.5,
+          8,
+          13
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -366,6 +403,14 @@
             {
               "timestamp": "2026-12-03T21:07:19.960203867Z",
               "fluc": 7.5
+            },
+            {
+              "timestamp": "2026-12-04T11:27:10.55961825Z",
+              "fluc": 8
+            },
+            {
+              "timestamp": "2026-12-04T11:37:21.113913007Z",
+              "fluc": 13
             }
           ],
           "open": {
@@ -373,8 +418,8 @@
             "fluc": 7.5
           },
           "high": {
-            "timestamp": "2026-12-03T21:07:19.960203867Z",
-            "fluc": 7.5
+            "timestamp": "2026-12-04T11:37:21.113913007Z",
+            "fluc": 13
           },
           "low": {
             "timestamp": "2026-12-03T21:07:19.960203867Z",
@@ -394,8 +439,8 @@
         "is_scratched": false,
         "gear": "",
         "odds": {
-          "fixed_win": 6,
-          "fixed_place": 2.3
+          "fixed_win": 8,
+          "fixed_place": 2.7
         },
         "scratch_time": 0,
         "barrier": 4,
@@ -437,7 +482,10 @@
         "trainer_location": "Coomealla",
         "meta": null,
         "flucs": [
-          6
+          6,
+          8.5,
+          6.5,
+          8
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -449,6 +497,18 @@
             {
               "timestamp": "2026-12-03T21:07:19.960199411Z",
               "fluc": 6
+            },
+            {
+              "timestamp": "2026-12-04T11:28:40.810100982Z",
+              "fluc": 8.5
+            },
+            {
+              "timestamp": "2026-12-04T11:35:45.9139866Z",
+              "fluc": 6.5
+            },
+            {
+              "timestamp": "2026-12-04T11:37:21.113931352Z",
+              "fluc": 8
             }
           ],
           "open": {
@@ -456,8 +516,8 @@
             "fluc": 6
           },
           "high": {
-            "timestamp": "2026-12-03T21:07:19.960199411Z",
-            "fluc": 6
+            "timestamp": "2026-12-04T11:28:40.810100982Z",
+            "fluc": 8.5
           },
           "low": {
             "timestamp": "2026-12-03T21:07:19.960199411Z",
@@ -553,8 +613,8 @@
         "is_scratched": false,
         "gear": "",
         "odds": {
-          "fixed_win": 2.25,
-          "fixed_place": 1.4
+          "fixed_win": 1.8,
+          "fixed_place": 1.24
         },
         "scratch_time": 0,
         "barrier": 5,
@@ -584,7 +644,7 @@
           "total": ""
         },
         "favourite": true,
-        "mover": true,
+        "mover": false,
         "speedmap": {
           "settling_lengths": 4,
           "entrant_id": "6c0186de-3a2d-4679-b4c1-2cbc8e4c5796",
@@ -598,7 +658,8 @@
         "flucs": [
           2.3,
           2.05,
-          2.25
+          1.7,
+          1.8
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -612,12 +673,16 @@
               "fluc": 2.3
             },
             {
-              "timestamp": "2026-12-03T21:21:20.515819852Z",
+              "timestamp": "2026-12-04T11:12:23.025154005Z",
               "fluc": 2.05
             },
             {
-              "timestamp": "2026-12-03T21:47:21.711209938Z",
-              "fluc": 2.25
+              "timestamp": "2026-12-04T11:36:02.015849209Z",
+              "fluc": 1.7
+            },
+            {
+              "timestamp": "2026-12-04T11:37:22.365417462Z",
+              "fluc": 1.8
             }
           ],
           "open": {
@@ -629,12 +694,12 @@
             "fluc": 2.3
           },
           "low": {
-            "timestamp": "2026-12-03T21:21:20.515819852Z",
-            "fluc": 2.05
+            "timestamp": "2026-12-04T11:36:02.015849209Z",
+            "fluc": 1.7
           },
           "nine_am": {
-            "timestamp": "2026-12-03T21:47:21.711209938Z",
-            "fluc": 2.25
+            "timestamp": "2026-12-03T21:07:19.960219606Z",
+            "fluc": 2.3
           }
         }
       },
@@ -646,8 +711,8 @@
         "is_scratched": false,
         "gear": "",
         "odds": {
-          "fixed_win": 2.5,
-          "fixed_place": 1.45
+          "fixed_win": 5,
+          "fixed_place": 2.15
         },
         "scratch_time": 0,
         "barrier": 1,
@@ -689,7 +754,9 @@
         "trainer_location": "Gawler River",
         "meta": null,
         "flucs": [
-          2.5
+          2.5,
+          2.9,
+          5
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -701,6 +768,14 @@
             {
               "timestamp": "2026-12-03T21:07:19.960210587Z",
               "fluc": 2.5
+            },
+            {
+              "timestamp": "2026-12-04T11:27:10.559638794Z",
+              "fluc": 2.9
+            },
+            {
+              "timestamp": "2026-12-04T11:37:02.108524593Z",
+              "fluc": 5
             }
           ],
           "open": {
@@ -708,8 +783,8 @@
             "fluc": 2.5
           },
           "high": {
-            "timestamp": "2026-12-03T21:07:19.960210587Z",
-            "fluc": 2.5
+            "timestamp": "2026-12-04T11:37:02.108524593Z",
+            "fluc": 5
           },
           "low": {
             "timestamp": "2026-12-03T21:07:19.960210587Z",
@@ -729,8 +804,8 @@
         "is_scratched": false,
         "gear": "",
         "odds": {
-          "fixed_win": 26,
-          "fixed_place": 7
+          "fixed_win": 41,
+          "fixed_place": 9.5
         },
         "scratch_time": 0,
         "barrier": 2,
@@ -772,7 +847,10 @@
         "trainer_location": "Mildura",
         "meta": null,
         "flucs": [
-          26
+          26,
+          51,
+          27,
+          41
         ],
         "scr_time": null,
         "competitor_id": "",
@@ -784,6 +862,18 @@
             {
               "timestamp": "2026-12-03T21:07:19.960211692Z",
               "fluc": 26
+            },
+            {
+              "timestamp": "2026-12-04T11:16:04.314781347Z",
+              "fluc": 51
+            },
+            {
+              "timestamp": "2026-12-04T11:30:02.910044881Z",
+              "fluc": 27
+            },
+            {
+              "timestamp": "2026-12-04T11:34:42.111091592Z",
+              "fluc": 41
             }
           ],
           "open": {
@@ -791,8 +881,8 @@
             "fluc": 26
           },
           "high": {
-            "timestamp": "2026-12-03T21:07:19.960211692Z",
-            "fluc": 26
+            "timestamp": "2026-12-04T11:16:04.314781347Z",
+            "fluc": 51
           },
           "low": {
             "timestamp": "2026-12-03T21:07:19.960211692Z",
@@ -805,17 +895,494 @@
         }
       }
     ],
-    "derivatives": null,
+    "derivatives": [
+      {
+        "entrant_id": "968ca5ca-3976-4903-9af3-0b7236364add",
+        "market_name": "Live Racing",
+        "primary_market": false,
+        "name": "My Ultimate Mateo",
+        "is_scratched": false,
+        "gear": "[Spreader Breastplate (Single Leg) ON]",
+        "odds": {
+          "fixed_win": 1,
+          "fixed_place": 0
+        },
+        "scratch_time": 0,
+        "barrier": 2,
+        "barrier_position": "Fr2",
+        "runner_number": 2,
+        "prize_money": "1360",
+        "age": 3,
+        "sex": "C",
+        "colour": "B",
+        "silk_colours": "BLACK, GREEN STARS, BLACK SLEEVES, GREEN STRIPE",
+        "silk_url_64x64": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/my-ultimate-mateo_64x64.png",
+        "silk_url_128x128": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/my-ultimate-mateo_128x128.png",
+        "form_comment": null,
+        "class_level": "",
+        "jockey": "Ellen Tormey",
+        "apprentice_indicator": "",
+        "allowance_weight": "",
+        "owners": "A Tormey",
+        "country": "AUS",
+        "trainer_name": "John Tormey",
+        "last_twenty_starts": "04635x",
+        "sire": "ALWAYS B MIKI (USA)",
+        "dam": "MILLWOOD IVY (NZ)",
+        "breeding": "3 c ALWAYS B MIKI (USA)-MILLWOOD IVY (NZ)",
+        "weight": {
+          "allocated": "",
+          "total": ""
+        },
+        "favourite": false,
+        "mover": false,
+        "speedmap": {
+          "settling_lengths": 8,
+          "entrant_id": "968ca5ca-3976-4903-9af3-0b7236364add",
+          "label": "Leader"
+        },
+        "form_indicators": null,
+        "past_performances": null,
+        "jockey_past_performances": null,
+        "trainer_location": "Junortoun",
+        "meta": null,
+        "flucs": [
+          3.5,
+          71
+        ],
+        "scr_time": null,
+        "competitor_id": "",
+        "ride_guide_exists": false,
+        "ride_guide_thumbnail": "",
+        "ride_guide_file": "",
+        "flucs_with_timestamp": {
+          "last_six": [
+            {
+              "timestamp": "2026-12-04T11:37:22.806393833Z",
+              "fluc": 3.5
+            },
+            {
+              "timestamp": "2026-12-04T11:38:57.310501076Z",
+              "fluc": 71
+            }
+          ],
+          "open": {
+            "timestamp": "2026-12-04T11:37:22.806393833Z",
+            "fluc": 3.5
+          },
+          "high": {
+            "timestamp": "2026-12-04T11:38:57.310501076Z",
+            "fluc": 71
+          },
+          "low": {
+            "timestamp": "2026-12-04T11:37:22.806393833Z",
+            "fluc": 3.5
+          },
+          "nine_am": {
+            "timestamp": "0001-01-01T00:00:00Z",
+            "fluc": 0
+          }
+        }
+      },
+      {
+        "entrant_id": "8a36f70c-441a-4cbf-a962-2fe1321f076a",
+        "market_name": "Live Racing",
+        "primary_market": false,
+        "name": "Shore Bet",
+        "is_scratched": false,
+        "gear": "",
+        "odds": {
+          "fixed_win": 1,
+          "fixed_place": 0
+        },
+        "scratch_time": 0,
+        "barrier": 5,
+        "barrier_position": "Fr5",
+        "runner_number": 6,
+        "prize_money": "1500",
+        "age": 2,
+        "sex": "C",
+        "colour": "B",
+        "silk_colours": "BLUE, YELLOW TRIANGULAR QUARTERS, WHITE SLEEVES WITH BLUE DIAMONDS",
+        "silk_url_64x64": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/shore-bet_64x64.png",
+        "silk_url_128x128": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/shore-bet_128x128.png",
+        "form_comment": null,
+        "class_level": "",
+        "jockey": "Aaron Dunn",
+        "apprentice_indicator": "",
+        "allowance_weight": "",
+        "owners": "A J Dunn",
+        "country": "AUS",
+        "trainer_name": "Aaron Dunn",
+        "last_twenty_starts": "32x",
+        "sire": "DOWNBYTHESEASIDE (USA)",
+        "dam": "ONE GOLDEN DAY (NZ)",
+        "breeding": "2 c DOWNBYTHESEASIDE (USA)-ONE GOLDEN DAY (NZ)",
+        "weight": {
+          "allocated": "",
+          "total": ""
+        },
+        "favourite": false,
+        "mover": false,
+        "speedmap": {
+          "settling_lengths": 4,
+          "entrant_id": "8a36f70c-441a-4cbf-a962-2fe1321f076a",
+          "label": "Midfield"
+        },
+        "form_indicators": null,
+        "past_performances": null,
+        "jockey_past_performances": null,
+        "trainer_location": "Horsham",
+        "meta": null,
+        "flucs": [
+          1.75,
+          2.25,
+          1.3,
+          1.35
+        ],
+        "scr_time": null,
+        "competitor_id": "",
+        "ride_guide_exists": false,
+        "ride_guide_thumbnail": "",
+        "ride_guide_file": "",
+        "flucs_with_timestamp": {
+          "last_six": [
+            {
+              "timestamp": "2026-12-04T11:37:22.806400149Z",
+              "fluc": 1.75
+            },
+            {
+              "timestamp": "2026-12-04T11:37:27.363084473Z",
+              "fluc": 2.25
+            },
+            {
+              "timestamp": "2026-12-04T11:38:52.308291503Z",
+              "fluc": 1.3
+            },
+            {
+              "timestamp": "2026-12-04T11:38:57.310510605Z",
+              "fluc": 1.35
+            }
+          ],
+          "open": {
+            "timestamp": "2026-12-04T11:37:22.806400149Z",
+            "fluc": 1.75
+          },
+          "high": {
+            "timestamp": "2026-12-04T11:37:27.363084473Z",
+            "fluc": 2.25
+          },
+          "low": {
+            "timestamp": "2026-12-04T11:38:52.308291503Z",
+            "fluc": 1.3
+          },
+          "nine_am": {
+            "timestamp": "0001-01-01T00:00:00Z",
+            "fluc": 0
+          }
+        }
+      },
+      {
+        "entrant_id": "273b2953-aceb-4884-9c2f-eb4ef4f70fbc",
+        "market_name": "Live Racing",
+        "primary_market": false,
+        "name": "All Other Runners (excludes 2, 4, 6, 7)",
+        "is_scratched": false,
+        "gear": "",
+        "odds": {
+          "fixed_win": 1,
+          "fixed_place": 0
+        },
+        "scratch_time": 0,
+        "barrier": 0,
+        "barrier_position": "",
+        "runner_number": 0,
+        "prize_money": "",
+        "age": 0,
+        "sex": "",
+        "colour": "",
+        "silk_colours": "",
+        "silk_url_64x64": "",
+        "silk_url_128x128": "",
+        "form_comment": null,
+        "class_level": "",
+        "jockey": "",
+        "apprentice_indicator": "",
+        "allowance_weight": "",
+        "owners": "",
+        "country": "",
+        "trainer_name": "",
+        "last_twenty_starts": "",
+        "sire": "",
+        "dam": "",
+        "breeding": "",
+        "weight": {
+          "allocated": "",
+          "total": ""
+        },
+        "favourite": false,
+        "mover": false,
+        "speedmap": {},
+        "form_indicators": null,
+        "past_performances": null,
+        "jockey_past_performances": null,
+        "trainer_location": "",
+        "meta": null,
+        "flucs": [
+          8,
+          2.7,
+          8.5,
+          3.6
+        ],
+        "scr_time": null,
+        "competitor_id": "",
+        "ride_guide_exists": false,
+        "ride_guide_thumbnail": "",
+        "ride_guide_file": "",
+        "flucs_with_timestamp": {
+          "last_six": [
+            {
+              "timestamp": "2026-12-04T11:37:22.806389095Z",
+              "fluc": 8
+            },
+            {
+              "timestamp": "2026-12-04T11:37:27.363094529Z",
+              "fluc": 2.7
+            },
+            {
+              "timestamp": "2026-12-04T11:37:57.059146999Z",
+              "fluc": 8.5
+            },
+            {
+              "timestamp": "2026-12-04T11:38:57.310516068Z",
+              "fluc": 3.6
+            }
+          ],
+          "open": {
+            "timestamp": "2026-12-04T11:37:22.806389095Z",
+            "fluc": 8
+          },
+          "high": {
+            "timestamp": "2026-12-04T11:37:57.059146999Z",
+            "fluc": 8.5
+          },
+          "low": {
+            "timestamp": "2026-12-04T11:37:27.363094529Z",
+            "fluc": 2.7
+          },
+          "nine_am": {
+            "timestamp": "0001-01-01T00:00:00Z",
+            "fluc": 0
+          }
+        }
+      },
+      {
+        "entrant_id": "d1875682-bd5d-40ea-bf34-c26c2b205159",
+        "market_name": "Live Racing",
+        "primary_market": false,
+        "name": "Betty Caroline",
+        "is_scratched": false,
+        "gear": "",
+        "odds": {
+          "fixed_win": 1,
+          "fixed_place": 0
+        },
+        "scratch_time": 0,
+        "barrier": 4,
+        "barrier_position": "Fr4",
+        "runner_number": 4,
+        "prize_money": "1640",
+        "age": 3,
+        "sex": "F",
+        "colour": "B",
+        "silk_colours": "BLACK, SILVER SPOT",
+        "silk_url_64x64": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/betty-caroline_64x64.png",
+        "silk_url_128x128": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/betty-caroline_128x128.png",
+        "form_comment": null,
+        "class_level": "",
+        "jockey": "Corey Johnson",
+        "apprentice_indicator": "",
+        "allowance_weight": "",
+        "owners": "F P Posgate, A M St Clair",
+        "country": "AUS",
+        "trainer_name": "F P Posgate",
+        "last_twenty_starts": "326",
+        "sire": "BETTING LINE (USA)",
+        "dam": "MODERN MADAM (AUS)",
+        "breeding": "3 f BETTING LINE (USA)-MODERN MADAM (AUS)",
+        "weight": {
+          "allocated": "",
+          "total": ""
+        },
+        "favourite": false,
+        "mover": false,
+        "speedmap": {
+          "settling_lengths": 9,
+          "entrant_id": "d1875682-bd5d-40ea-bf34-c26c2b205159",
+          "label": "Leader"
+        },
+        "form_indicators": null,
+        "past_performances": null,
+        "jockey_past_performances": null,
+        "trainer_location": "Coomealla",
+        "meta": null,
+        "flucs": [
+          7,
+          4.8,
+          11,
+          9
+        ],
+        "scr_time": null,
+        "competitor_id": "",
+        "ride_guide_exists": false,
+        "ride_guide_thumbnail": "",
+        "ride_guide_file": "",
+        "flucs_with_timestamp": {
+          "last_six": [
+            {
+              "timestamp": "2026-12-04T11:37:22.80640578Z",
+              "fluc": 7
+            },
+            {
+              "timestamp": "2026-12-04T11:38:27.308940057Z",
+              "fluc": 4.8
+            },
+            {
+              "timestamp": "2026-12-04T11:38:42.305077448Z",
+              "fluc": 11
+            },
+            {
+              "timestamp": "2026-12-04T11:38:57.310520822Z",
+              "fluc": 9
+            }
+          ],
+          "open": {
+            "timestamp": "2026-12-04T11:37:22.80640578Z",
+            "fluc": 7
+          },
+          "high": {
+            "timestamp": "2026-12-04T11:38:42.305077448Z",
+            "fluc": 11
+          },
+          "low": {
+            "timestamp": "2026-12-04T11:38:27.308940057Z",
+            "fluc": 4.8
+          },
+          "nine_am": {
+            "timestamp": "0001-01-01T00:00:00Z",
+            "fluc": 0
+          }
+        }
+      },
+      {
+        "entrant_id": "ad143999-2025-40bd-9bac-7ee2fbc660e1",
+        "market_name": "Live Racing",
+        "primary_market": false,
+        "name": "Maddisons Secret",
+        "is_scratched": false,
+        "gear": "",
+        "odds": {
+          "fixed_win": 1,
+          "fixed_place": 0
+        },
+        "scratch_time": 0,
+        "barrier": 1,
+        "barrier_position": "Sr1",
+        "runner_number": 7,
+        "prize_money": "0",
+        "age": 2,
+        "sex": "F",
+        "colour": "B",
+        "silk_colours": "RED, BLUE STARS, BLUE & WHITE CHECKED SLEEVES, RED CUFFS, BLUE COLLAR & WAISTBAND",
+        "silk_url_64x64": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/maddisons-secret_64x64.png",
+        "silk_url_128x128": "https://cdn.prod.pricekinetics.com/silks/events/racing/betmakers-cmFjZToyMTk3OTk2/maddisons-secret_128x128.png",
+        "form_comment": null,
+        "class_level": "",
+        "jockey": "Wayne Hill",
+        "apprentice_indicator": "",
+        "allowance_weight": "",
+        "owners": "ABR Bloodstock Pty Ltd",
+        "country": "AUS",
+        "trainer_name": "P C Bain",
+        "last_twenty_starts": "",
+        "sire": "CAPTAINTREACHEROUS (USA)",
+        "dam": "SWEET MADDISON (NZ)",
+        "breeding": "2 f CAPTAINTREACHEROUS (USA)-SWEET MADDISON (NZ)",
+        "weight": {
+          "allocated": "",
+          "total": ""
+        },
+        "favourite": false,
+        "mover": false,
+        "speedmap": {
+          "settling_lengths": 5,
+          "entrant_id": "ad143999-2025-40bd-9bac-7ee2fbc660e1",
+          "label": "Midfield"
+        },
+        "form_indicators": null,
+        "past_performances": null,
+        "jockey_past_performances": null,
+        "trainer_location": "Gawler River",
+        "meta": null,
+        "flucs": [
+          4.6,
+          3.9,
+          8,
+          5
+        ],
+        "scr_time": null,
+        "competitor_id": "",
+        "ride_guide_exists": false,
+        "ride_guide_thumbnail": "",
+        "ride_guide_file": "",
+        "flucs_with_timestamp": {
+          "last_six": [
+            {
+              "timestamp": "2026-12-04T11:37:22.806344456Z",
+              "fluc": 4.6
+            },
+            {
+              "timestamp": "2026-12-04T11:38:02.056589043Z",
+              "fluc": 3.9
+            },
+            {
+              "timestamp": "2026-12-04T11:38:32.305988972Z",
+              "fluc": 8
+            },
+            {
+              "timestamp": "2026-12-04T11:38:57.310532522Z",
+              "fluc": 5
+            }
+          ],
+          "open": {
+            "timestamp": "2026-12-04T11:37:22.806344456Z",
+            "fluc": 4.6
+          },
+          "high": {
+            "timestamp": "2026-12-04T11:38:32.305988972Z",
+            "fluc": 8
+          },
+          "low": {
+            "timestamp": "2026-12-04T11:38:02.056589043Z",
+            "fluc": 3.9
+          },
+          "nine_am": {
+            "timestamp": "0001-01-01T00:00:00Z",
+            "fluc": 0
+          }
+        }
+      }
+    ],
     "mover": {
-      "entrant_id": "6c0186de-3a2d-4679-b4c1-2cbc8e4c5796",
-      "market_name": "Final Field",
-      "primary_market": true,
+      "entrant_id": "8a36f70c-441a-4cbf-a962-2fe1321f076a",
+      "market_name": "Live Racing",
+      "primary_market": false,
       "name": "Shore Bet",
       "is_scratched": false,
       "gear": "",
       "odds": {
-        "fixed_win": 2.25,
-        "fixed_place": 1.4
+        "fixed_win": 1,
+        "fixed_place": 0
       },
       "scratch_time": 0,
       "barrier": 5,
@@ -848,7 +1415,7 @@
       "mover": true,
       "speedmap": {
         "settling_lengths": 4,
-        "entrant_id": "6c0186de-3a2d-4679-b4c1-2cbc8e4c5796"
+        "entrant_id": "8a36f70c-441a-4cbf-a962-2fe1321f076a"
       },
       "form_indicators": null,
       "past_performances": null,
