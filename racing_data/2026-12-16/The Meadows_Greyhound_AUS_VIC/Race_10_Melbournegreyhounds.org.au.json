@@ -1,7 +1,7 @@
 {
   "header": {
     "title": "Event Details: cf93290e-b6db-4533-b4c2-ed0d480aeb98",
-    "generated_time": "2026-12-15T16:56:48.215375246Z",
+    "generated_time": "2026-12-16T10:17:28.289751032Z",
     "url": "/affiliates/v1/racing/events/cf93290e-b6db-4533-b4c2-ed0d480aeb98?enc=json&include_form=true&include_odds=true&include_flucs=true&include_speedmap=true&include_past_performances=true&include_form_indicators=true&include_jockey_stats=true&include_trainer_stats=true"
   },
   "params": {
@@ -35,7 +35,7 @@
       "country": "AUS",
       "state": "VIC",
       "distance": 525,
-      "weather": "",
+      "weather": "Fine",
       "form_guide": "",
       "comment": "SPICY SEDUCTION (7) has some solid form under her belt and proved too strong last time to win by one length at this track in a handy 30.56 beating Trajectory. Shapes as a top winning chance on latest effort. THERMAL FLAME (4) was game in defeat with a narrow loss in last time, when a neck third behind Miss Maximus in 30.68 and posting a new PB this course and distance. Expected to feature again. MR. JONES (1) has been out of the placings at his last couple but on the winners' heels when placing three back (25.61) in a Grade 5 at Ballarat. Has the ability and can find best this time. ULTRA PUB RUN (5) cannot be overlooked following a recent top-three finish at a big quote.",
       "silk_base_url": "drr38safykj6s.cloudfront.net",
@@ -85,23 +85,24 @@
       "track_home_straight": 0
     },
     "favourite": {
-      "entrant_id": "",
-      "market_name": "",
-      "primary_market": false,
-      "name": "",
+      "entrant_id": "91e4b8eb-9e09-4fc6-8a16-82626eda0417",
+      "market_name": "Final Field",
+      "primary_market": true,
+      "name": "Belair Crown",
       "is_scratched": false,
       "gear": "",
+      "best_time": "30.48",
       "odds": {
-        "fixed_win": 0,
-        "fixed_place": 0
+        "fixed_win": 3.3,
+        "fixed_place": 1.8
       },
       "scratch_time": 0,
-      "barrier": 0,
-      "runner_number": 0,
-      "prize_money": "",
-      "age": 0,
-      "sex": "",
-      "colour": "",
+      "barrier": 2,
+      "runner_number": 2,
+      "prize_money": "16060",
+      "age": 3,
+      "sex": "B",
+      "colour": "BL",
       "silk_colours": "",
       "silk_url_64x64": "",
       "silk_url_128x128": "",
@@ -110,24 +111,27 @@
       "jockey": "",
       "apprentice_indicator": "",
       "allowance_weight": "",
-      "owners": "",
-      "country": "",
-      "trainer_name": "",
-      "last_twenty_starts": "",
-      "sire": "",
-      "dam": "",
-      "breeding": "",
+      "owners": "GEOFFREY WICKHAM",
+      "country": "AUS",
+      "trainer_name": "Trevor Steel",
+      "last_twenty_starts": "3644564252",
+      "sire": "KINLOCH BRAE (USA)",
+      "dam": "GEORGE'S FANCY (AUS)",
+      "breeding": "b KINLOCH BRAE (USA)-GEORGE'S FANCY (AUS)",
       "weight": {
         "allocated": "",
         "total": ""
       },
       "favourite": false,
       "mover": false,
-      "speedmap": {},
+      "speedmap": {
+        "settling_lengths": 8,
+        "entrant_id": "91e4b8eb-9e09-4fc6-8a16-82626eda0417"
+      },
       "form_indicators": null,
       "past_performances": null,
       "jockey_past_performances": null,
-      "trainer_location": ""
+      "trainer_location": "NULLAWARRE NORTH"
     },
     "runners": [
       {
@@ -139,8 +143,8 @@
         "gear": "",
         "best_time": "NBT",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 3.4,
+          "fixed_place": 1.85
         },
         "scratch_time": 0,
         "barrier": 1,
@@ -180,25 +184,57 @@
         "jockey_past_performances": null,
         "trainer_location": "PENTLAND HILLS",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          2.9,
+          3,
+          3.1,
+          3.2,
+          3.3,
+          3.4
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:20:10.242593356Z",
+              "fluc": 2.9
+            },
+            {
+              "timestamp": "2026-12-16T00:18:49.991214673Z",
+              "fluc": 3
+            },
+            {
+              "timestamp": "2026-12-16T00:19:15.189068456Z",
+              "fluc": 3.1
+            },
+            {
+              "timestamp": "2026-12-16T04:49:20.841074154Z",
+              "fluc": 3.2
+            },
+            {
+              "timestamp": "2026-12-16T04:50:18.300183365Z",
+              "fluc": 3.3
+            },
+            {
+              "timestamp": "2026-12-16T05:59:54.440574976Z",
+              "fluc": 3.4
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946435453Z",
+            "fluc": 2.8
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T05:59:54.440574976Z",
+            "fluc": 3.4
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946435453Z",
+            "fluc": 2.8
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -215,8 +251,8 @@
         "gear": "",
         "best_time": "30.48",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 3.3,
+          "fixed_place": 1.8
         },
         "scratch_time": 0,
         "barrier": 2,
@@ -244,7 +280,7 @@
           "allocated": "",
           "total": ""
         },
-        "favourite": false,
+        "favourite": true,
         "mover": false,
         "speedmap": {
           "settling_lengths": 8,
@@ -256,25 +292,42 @@
         "jockey_past_performances": null,
         "trainer_location": "NULLAWARRE NORTH",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          3.3,
+          3.2,
+          3.3
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:54.946422707Z",
+              "fluc": 3.3
+            },
+            {
+              "timestamp": "2026-12-15T22:20:10.242579388Z",
+              "fluc": 3.2
+            },
+            {
+              "timestamp": "2026-12-15T22:21:32.192262539Z",
+              "fluc": 3.3
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946422707Z",
+            "fluc": 3.3
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:21:32.192262539Z",
+            "fluc": 3.3
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:20:10.242579388Z",
+            "fluc": 3.2
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -295,7 +348,7 @@
           "fixed_place": 0
         },
         "scratch_time": 1797222568,
-        "barrier": 0,
+        "barrier": 3,
         "runner_number": 3,
         "prize_money": "",
         "age": 0,
@@ -311,7 +364,7 @@
         "allowance_weight": "",
         "owners": "",
         "country": "",
-        "trainer_name": "",
+        "trainer_name": "No Trainer",
         "last_twenty_starts": "",
         "sire": "",
         "dam": "",
@@ -363,8 +416,8 @@
         "gear": "",
         "best_time": "30.68",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 4.5,
+          "fixed_place": 2.15
         },
         "scratch_time": 0,
         "barrier": 4,
@@ -393,7 +446,7 @@
           "total": ""
         },
         "favourite": false,
-        "mover": false,
+        "mover": true,
         "speedmap": {
           "settling_lengths": 4,
           "entrant_id": "be7d32c2-8f6c-4bce-b2e8-419403723a3d",
@@ -404,25 +457,57 @@
         "jockey_past_performances": null,
         "trainer_location": "NEILBOROUGH",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          6,
+          5.5,
+          5,
+          4.8,
+          4.6,
+          4.5
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-16T00:18:49.991206989Z",
+              "fluc": 6
+            },
+            {
+              "timestamp": "2026-12-16T00:19:15.189050856Z",
+              "fluc": 5.5
+            },
+            {
+              "timestamp": "2026-12-16T00:19:56.491052993Z",
+              "fluc": 5
+            },
+            {
+              "timestamp": "2026-12-16T04:49:20.84107238Z",
+              "fluc": 4.8
+            },
+            {
+              "timestamp": "2026-12-16T04:50:18.300151567Z",
+              "fluc": 4.6
+            },
+            {
+              "timestamp": "2026-12-16T04:51:30.340617145Z",
+              "fluc": 4.5
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946449422Z",
+            "fluc": 7
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946449422Z",
+            "fluc": 7
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T04:51:30.340617145Z",
+            "fluc": 4.5
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -439,8 +524,8 @@
         "gear": "",
         "best_time": "30.77",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 23,
+          "fixed_place": 6
         },
         "scratch_time": 0,
         "barrier": 5,
@@ -480,25 +565,57 @@
         "jockey_past_performances": null,
         "trainer_location": "CUDGEE",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          17,
+          16,
+          17,
+          19,
+          21,
+          23
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:21:32.19227207Z",
+              "fluc": 17
+            },
+            {
+              "timestamp": "2026-12-15T22:22:12.740513763Z",
+              "fluc": 16
+            },
+            {
+              "timestamp": "2026-12-15T23:46:29.540732426Z",
+              "fluc": 17
+            },
+            {
+              "timestamp": "2026-12-16T00:19:15.189062185Z",
+              "fluc": 19
+            },
+            {
+              "timestamp": "2026-12-16T04:49:20.841071666Z",
+              "fluc": 21
+            },
+            {
+              "timestamp": "2026-12-16T04:50:18.300160705Z",
+              "fluc": 23
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946417714Z",
+            "fluc": 15
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T04:50:18.300160705Z",
+            "fluc": 23
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946417714Z",
+            "fluc": 15
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -519,7 +636,7 @@
           "fixed_place": 0
         },
         "scratch_time": 1797222568,
-        "barrier": 0,
+        "barrier": 6,
         "runner_number": 6,
         "prize_money": "",
         "age": 0,
@@ -535,7 +652,7 @@
         "allowance_weight": "",
         "owners": "",
         "country": "",
-        "trainer_name": "",
+        "trainer_name": "No Trainer",
         "last_twenty_starts": "",
         "sire": "",
         "dam": "",
@@ -587,8 +704,8 @@
         "gear": "",
         "best_time": "30.27",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 4,
+          "fixed_place": 2
         },
         "scratch_time": 0,
         "barrier": 7,
@@ -628,25 +745,47 @@
         "jockey_past_performances": null,
         "trainer_location": "WOODSTOCK",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          4.2,
+          4,
+          3.9,
+          4
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:54.94644452Z",
+              "fluc": 4.2
+            },
+            {
+              "timestamp": "2026-12-15T22:19:49.990763109Z",
+              "fluc": 4
+            },
+            {
+              "timestamp": "2026-12-15T22:21:32.192267516Z",
+              "fluc": 3.9
+            },
+            {
+              "timestamp": "2026-12-15T23:46:29.540737193Z",
+              "fluc": 4
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.94644452Z",
+            "fluc": 4.2
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.94644452Z",
+            "fluc": 4.2
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:21:32.192267516Z",
+            "fluc": 3.9
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -663,8 +802,8 @@
         "gear": "",
         "best_time": "30.54",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 5,
+          "fixed_place": 2.3
         },
         "scratch_time": 0,
         "barrier": 8,
@@ -704,25 +843,42 @@
         "jockey_past_performances": null,
         "trainer_location": "NULLAWARRE NORTH",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          5,
+          4.8,
+          5
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:54.946418408Z",
+              "fluc": 5
+            },
+            {
+              "timestamp": "2026-12-15T22:20:10.24259441Z",
+              "fluc": 4.8
+            },
+            {
+              "timestamp": "2026-12-15T22:22:12.740516804Z",
+              "fluc": 5
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:54.946418408Z",
+            "fluc": 5
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:22:12.740516804Z",
+            "fluc": 5
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:20:10.24259441Z",
+            "fluc": 4.8
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -733,23 +889,24 @@
     ],
     "derivatives": null,
     "mover": {
-      "entrant_id": "",
-      "market_name": "",
-      "primary_market": false,
-      "name": "",
+      "entrant_id": "be7d32c2-8f6c-4bce-b2e8-419403723a3d",
+      "market_name": "Final Field",
+      "primary_market": true,
+      "name": "Thermal Flame",
       "is_scratched": false,
       "gear": "",
+      "best_time": "30.68",
       "odds": {
-        "fixed_win": 0,
-        "fixed_place": 0
+        "fixed_win": 4.5,
+        "fixed_place": 2.15
       },
       "scratch_time": 0,
-      "barrier": 0,
-      "runner_number": 0,
-      "prize_money": "",
-      "age": 0,
-      "sex": "",
-      "colour": "",
+      "barrier": 4,
+      "runner_number": 4,
+      "prize_money": "19685",
+      "age": 3,
+      "sex": "B",
+      "colour": "RED/BDL",
       "silk_colours": "",
       "silk_url_64x64": "",
       "silk_url_128x128": "",
@@ -758,24 +915,27 @@
       "jockey": "",
       "apprentice_indicator": "",
       "allowance_weight": "",
-      "owners": "",
-      "country": "",
-      "trainer_name": "",
-      "last_twenty_starts": "",
-      "sire": "",
-      "dam": "",
-      "breeding": "",
+      "owners": "Big Three",
+      "country": "AUS",
+      "trainer_name": "Carol Jackson",
+      "last_twenty_starts": "3238876533",
+      "sire": "AUSSIE INFRARED (AUS)",
+      "dam": "FAUN FLAME (AUS)",
+      "breeding": "b AUSSIE INFRARED (AUS)-FAUN FLAME (AUS)",
       "weight": {
         "allocated": "",
         "total": ""
       },
       "favourite": false,
-      "mover": false,
-      "speedmap": {},
+      "mover": true,
+      "speedmap": {
+        "settling_lengths": 4,
+        "entrant_id": "be7d32c2-8f6c-4bce-b2e8-419403723a3d"
+      },
       "form_indicators": null,
       "past_performances": null,
       "jockey_past_performances": null,
-      "trainer_location": ""
+      "trainer_location": "NEILBOROUGH"
     },
     "big_bets": null,
     "live_bets": null,

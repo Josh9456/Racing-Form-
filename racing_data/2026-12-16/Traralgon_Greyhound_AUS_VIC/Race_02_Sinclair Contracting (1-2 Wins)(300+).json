@@ -1,7 +1,7 @@
 {
   "header": {
     "title": "Event Details: 3c74d1aa-0d30-4cfc-9324-d3f2a006d0b6",
-    "generated_time": "2026-12-15T16:55:20.830163301Z",
+    "generated_time": "2026-12-16T10:16:13.757730593Z",
     "url": "/affiliates/v1/racing/events/3c74d1aa-0d30-4cfc-9324-d3f2a006d0b6?enc=json&include_form=true&include_odds=true&include_flucs=true&include_speedmap=true&include_past_performances=true&include_form_indicators=true&include_jockey_stats=true&include_trainer_stats=true"
   },
   "params": {
@@ -23,19 +23,19 @@
       "meeting_name": "Traralgon",
       "display_meeting_name": "Traralgon",
       "meeting_id": "7640cbb2-a657-5ae3-ad28-0c4a5efa9c76",
-      "status": "Open",
+      "status": "Final",
       "description": "Sinclair Contracting (1-2 Wins)(300+)",
       "advertised_start": 1797391020,
-      "actual_start": 1797391020,
+      "actual_start": 1797391064,
       "advertised_start_string": "2026-12-16 03:17:00 +0000 UTC",
-      "actual_start_string": "2026-12-16 03:17:00 +0000 UTC",
+      "actual_start_string": "2026-12-16 03:17:44 +0000 UTC",
       "race_number": 2,
       "type": "G",
       "start_type": "",
       "country": "AUS",
       "state": "VIC",
       "distance": 350,
-      "weather": "fine",
+      "weather": "Fine",
       "form_guide": "",
       "comment": "SURE PRIZE (8) latest effort finished 4th in a T3 Grade 7 on December 11 over 300m at Healesville behind She's A Brute beaten 5.5 lengths (17.35). Rates on top and should go close. LADY TESS (4) finished well back at Geelong last time when a 13 length seventh (23.39) but scored five back at this track (20.66). Likely to be about the mark. HOMEBUSH FERN (2) comes off an average run last start when fifth at Warragul over 400m behind Where's Boris (23.56) in a Bottom Up - Grade 7. Has the ability to give this a shake. AMARYLLIS (1) has ability and can feature with the right run after missing a cheque here most recently.",
       "silk_base_url": "drr38safykj6s.cloudfront.net",
@@ -84,24 +84,626 @@
       },
       "track_home_straight": 0
     },
+    "results": [
+      {
+        "position": 1,
+        "name": "Aston Ellie",
+        "barrier": 6,
+        "runner_number": 6,
+        "margin_length": 5.5,
+        "entrant_id": "228bc5f4-b9af-4904-a0c0-7b8d6fa92cc0"
+      },
+      {
+        "position": 2,
+        "name": "Rochard",
+        "barrier": 3,
+        "runner_number": 3,
+        "margin_length": 5.5,
+        "entrant_id": "3abe3223-ddf2-45a3-b7a2-b7f44ece7a22"
+      },
+      {
+        "position": 3,
+        "name": "Homebush Fern",
+        "barrier": 2,
+        "runner_number": 2,
+        "margin_length": 9,
+        "entrant_id": "d3606f1f-2193-4cfd-9e41-01c129c48d3f"
+      },
+      {
+        "position": 4,
+        "name": "Amaryllis",
+        "barrier": 1,
+        "runner_number": 1,
+        "margin_length": 9.5,
+        "entrant_id": "4c02a2e1-e37a-47ef-89a4-62fe230ea989"
+      },
+      {
+        "position": 5,
+        "name": "Lady Tess",
+        "barrier": 4,
+        "runner_number": 4,
+        "margin_length": 10.25,
+        "entrant_id": "477c9834-2112-4cd3-8821-4b8c2dd41c32"
+      },
+      {
+        "position": 6,
+        "name": "Sure Prize",
+        "barrier": 8,
+        "runner_number": 8,
+        "margin_length": 13.25,
+        "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8"
+      },
+      {
+        "position": 7,
+        "name": "Dr. Aurora",
+        "barrier": 5,
+        "runner_number": 5,
+        "margin_length": 14,
+        "entrant_id": "ac234532-d763-4ac1-b389-dfb0c0839b07"
+      },
+      {
+        "position": 8,
+        "name": "Rusty Rancher",
+        "barrier": 7,
+        "runner_number": 7,
+        "margin_length": 15.75,
+        "entrant_id": "f694f980-646c-4ecf-9521-30a591cdbe66"
+      }
+    ],
+    "dividends": [
+      {
+        "id": "df81bc6d-d45d-5c38-aed0-6150d15fc959",
+        "tote": "QLD",
+        "product_name": "Quinella",
+        "status": "Final",
+        "dividend": 75.3,
+        "pool_size": 2117,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "6835af63-75b5-5e0d-99ed-f908da077dfd",
+        "tote": "VIC",
+        "product_name": "First Four",
+        "status": "Final",
+        "dividend": 4794.7,
+        "pool_size": 6685,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          },
+          {
+            "runner_number": 2,
+            "position": 3
+          },
+          {
+            "runner_number": 1,
+            "position": 4
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "d8b9a8ea-01a2-56a8-a174-ea19e79fbcf3",
+        "tote": "NSW",
+        "product_name": "Running Double",
+        "status": "Final",
+        "dividend": 129.8,
+        "pool_size": 31,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "2127584b-de3e-5b8a-9c78-0372f0d93698",
+        "tote": "VIC",
+        "product_name": "Tote Win",
+        "status": "Final",
+        "dividend": 25.5,
+        "pool_size": 5062,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "c5b70395-73fe-5b6b-8826-9f131303396b",
+        "tote": "NSW",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 3.7,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 2,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "62b9d4ab-4a91-5e26-8e4e-04248cec2fed",
+        "tote": "QLD",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 6.7,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "722094af-032b-55af-a279-551fa6530eea",
+        "tote": "VIC",
+        "product_name": "Quinella",
+        "status": "Final",
+        "dividend": 75.3,
+        "pool_size": 2117,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "903f9b5b-b801-59e6-aa3d-fd844c30d38d",
+        "tote": "QLD",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 3.3,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 3,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "18f1a352-fc95-53f9-9f9a-eebea35bdf3b",
+        "tote": "NSW",
+        "product_name": "Tote Win",
+        "status": "Final",
+        "dividend": 25.5,
+        "pool_size": 5062,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "56658e0f-d8fc-5671-adca-6025709e2cb9",
+        "tote": "QLD",
+        "product_name": "First Four",
+        "status": "Final",
+        "dividend": 4794.7,
+        "pool_size": 6685,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          },
+          {
+            "runner_number": 2,
+            "position": 3
+          },
+          {
+            "runner_number": 1,
+            "position": 4
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "fd64db26-1b96-5f12-abfd-e49fae21495d",
+        "tote": "NSW",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 3.3,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 3,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "acbbf3cf-b405-57c4-aed2-4dbafbd1261a",
+        "tote": "NSW",
+        "product_name": "Exacta",
+        "status": "Final",
+        "dividend": 151,
+        "pool_size": 1497,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "17edd999-7fd5-5200-8bd3-43fc28870e45",
+        "tote": "VIC",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 3.7,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 2,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "19313ded-bed2-5449-b39e-749f517e9abb",
+        "tote": "NSW",
+        "product_name": "Trifecta",
+        "status": "Final",
+        "dividend": 1513.8,
+        "pool_size": 6773,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          },
+          {
+            "runner_number": 2,
+            "position": 3
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "a954e440-6f40-5fda-8fab-238a1d140bed",
+        "tote": "QLD",
+        "product_name": "Tote Win",
+        "status": "Final",
+        "dividend": 25.5,
+        "pool_size": 5062,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "30d73f9e-d97c-5ac3-8846-f97a150c2c75",
+        "tote": "VIC",
+        "product_name": "Running Double",
+        "status": "Final",
+        "dividend": 129.8,
+        "pool_size": 31,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "e475bf52-347c-5610-93fe-32f31dbda69e",
+        "tote": "QLD",
+        "product_name": "Trifecta",
+        "status": "Final",
+        "dividend": 1513.8,
+        "pool_size": 6773,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          },
+          {
+            "runner_number": 2,
+            "position": 3
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "8c3e40ba-e936-526c-8aac-ab019b6c1ec1",
+        "tote": "NSW",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 6.7,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "7bad81cd-34ad-5034-b8f1-5603b3c775ff",
+        "tote": "QLD",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 3.7,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 2,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "16a8436e-3ebc-5356-94ff-6b971655b539",
+        "tote": "NSW",
+        "product_name": "Quinella",
+        "status": "Final",
+        "dividend": 75.3,
+        "pool_size": 2117,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "b260ea22-70b2-5a02-9cc9-267b4bc5ac11",
+        "tote": "VIC",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 3.3,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 3,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "37113711-52c2-591f-97b0-a1a72bdcfb7f",
+        "tote": "VIC",
+        "product_name": "Tote Place",
+        "status": "Final",
+        "dividend": 6.7,
+        "pool_size": 1616,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "c4504756-5273-5636-b610-6781c9560604",
+        "tote": "VIC",
+        "product_name": "Trifecta",
+        "status": "Final",
+        "dividend": 1513.8,
+        "pool_size": 6773,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          },
+          {
+            "runner_number": 2,
+            "position": 3
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "6a75266b-1e2a-5560-bd02-e2cc84a278eb",
+        "tote": "NSW",
+        "product_name": "First Four",
+        "status": "Final",
+        "dividend": 4794.7,
+        "pool_size": 6685,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          },
+          {
+            "runner_number": 2,
+            "position": 3
+          },
+          {
+            "runner_number": 1,
+            "position": 4
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "cb127785-5c27-5160-9a8d-d03c029fe723",
+        "tote": "VIC",
+        "product_name": "Exacta",
+        "status": "Final",
+        "dividend": 151,
+        "pool_size": 1497,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "53a2940f-106b-5a4a-9e6b-705be56dd0ae",
+        "tote": "QLD",
+        "product_name": "Running Double",
+        "status": "Final",
+        "dividend": 129.8,
+        "pool_size": 31,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 2
+          }
+        ],
+        "description": ""
+      },
+      {
+        "id": "494f60ba-11aa-51ac-9b80-9b81bc4a32f7",
+        "tote": "QLD",
+        "product_name": "Exacta",
+        "status": "Final",
+        "dividend": 151,
+        "pool_size": 1497,
+        "jackpot_size": 0,
+        "positions": [
+          {
+            "runner_number": 6,
+            "position": 1
+          },
+          {
+            "runner_number": 3,
+            "position": 2
+          }
+        ],
+        "description": ""
+      }
+    ],
+    "substitutions": [
+      {
+        "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8",
+        "tote": "NSW",
+        "product_name": "Tote Win"
+      },
+      {
+        "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8",
+        "tote": "QLD",
+        "product_name": "Tote Win"
+      },
+      {
+        "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8",
+        "tote": "VIC",
+        "product_name": "Tote Win"
+      }
+    ],
     "favourite": {
-      "entrant_id": "",
-      "market_name": "",
-      "primary_market": false,
-      "name": "",
+      "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8",
+      "market_name": "Final Field",
+      "primary_market": true,
+      "name": "Sure Prize",
       "is_scratched": false,
       "gear": "",
+      "best_time": "20.62",
       "odds": {
-        "fixed_win": 0,
-        "fixed_place": 0
+        "fixed_win": 2.1,
+        "fixed_place": 1.2
       },
       "scratch_time": 0,
-      "barrier": 0,
-      "runner_number": 0,
-      "prize_money": "",
-      "age": 0,
-      "sex": "",
-      "colour": "",
+      "barrier": 8,
+      "runner_number": 8,
+      "prize_money": "3345",
+      "age": 2,
+      "sex": "B",
+      "colour": "BL/WH",
       "silk_colours": "",
       "silk_url_64x64": "",
       "silk_url_128x128": "",
@@ -110,24 +712,27 @@
       "jockey": "",
       "apprentice_indicator": "",
       "allowance_weight": "",
-      "owners": "",
-      "country": "",
-      "trainer_name": "",
-      "last_twenty_starts": "",
-      "sire": "",
-      "dam": "",
-      "breeding": "",
+      "owners": "BRAD SANDS",
+      "country": "AUS",
+      "trainer_name": "Frank Toth",
+      "last_twenty_starts": "1455542344",
+      "sire": "SPEED STAR (AUS)",
+      "dam": "BEAR FORCE TWO (AUS)",
+      "breeding": "b SPEED STAR (AUS)-BEAR FORCE TWO (AUS)",
       "weight": {
         "allocated": "",
         "total": ""
       },
       "favourite": false,
       "mover": false,
-      "speedmap": {},
+      "speedmap": {
+        "settling_lengths": 6,
+        "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8"
+      },
       "form_indicators": null,
       "past_performances": null,
       "jockey_past_performances": null,
-      "trainer_location": ""
+      "trainer_location": "PAKENHAM"
     },
     "runners": [
       {
@@ -139,8 +744,8 @@
         "gear": "",
         "best_time": "20.65",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 14,
+          "fixed_place": 2.5
         },
         "scratch_time": 0,
         "barrier": 1,
@@ -180,25 +785,42 @@
         "jockey_past_performances": null,
         "trainer_location": "HAZELWOOD NORTH",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          9.5,
+          10,
+          14
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.375284369Z",
+              "fluc": 9.5
+            },
+            {
+              "timestamp": "2026-12-16T03:14:14.226165298Z",
+              "fluc": 10
+            },
+            {
+              "timestamp": "2026-12-16T03:17:19.177866175Z",
+              "fluc": 14
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375284369Z",
+            "fluc": 9.5
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:17:19.177866175Z",
+            "fluc": 14
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375284369Z",
+            "fluc": 9.5
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -215,8 +837,8 @@
         "gear": "",
         "best_time": "20.65",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 15,
+          "fixed_place": 2.6
         },
         "scratch_time": 0,
         "barrier": 2,
@@ -256,25 +878,42 @@
         "jockey_past_performances": null,
         "trainer_location": "LONGFORD",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          5.5,
+          7.5,
+          15
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.375294456Z",
+              "fluc": 5.5
+            },
+            {
+              "timestamp": "2026-12-16T03:09:53.374298575Z",
+              "fluc": 7.5
+            },
+            {
+              "timestamp": "2026-12-16T03:17:34.482147392Z",
+              "fluc": 15
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375294456Z",
+            "fluc": 5.5
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:17:34.482147392Z",
+            "fluc": 15
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375294456Z",
+            "fluc": 5.5
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -291,8 +930,8 @@
         "gear": "",
         "best_time": "20.49",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 12,
+          "fixed_place": 2.15
         },
         "scratch_time": 0,
         "barrier": 3,
@@ -332,25 +971,47 @@
         "jockey_past_performances": null,
         "trainer_location": "MOE",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          17,
+          13,
+          10,
+          12
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.375379178Z",
+              "fluc": 17
+            },
+            {
+              "timestamp": "2026-12-16T03:11:49.980478346Z",
+              "fluc": 13
+            },
+            {
+              "timestamp": "2026-12-16T03:15:16.072563248Z",
+              "fluc": 10
+            },
+            {
+              "timestamp": "2026-12-16T03:17:22.320275077Z",
+              "fluc": 12
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375379178Z",
+            "fluc": 17
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375379178Z",
+            "fluc": 17
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:15:16.072563248Z",
+            "fluc": 10
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -367,8 +1028,8 @@
         "gear": "",
         "best_time": "20.66",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 2.6,
+          "fixed_place": 1.26
         },
         "scratch_time": 0,
         "barrier": 4,
@@ -408,25 +1069,47 @@
         "jockey_past_performances": null,
         "trainer_location": "GIFFARD WEST",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          2.7,
+          2.3,
+          2.9,
+          2.6
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.375389299Z",
+              "fluc": 2.7
+            },
+            {
+              "timestamp": "2026-12-16T03:09:53.374301922Z",
+              "fluc": 2.3
+            },
+            {
+              "timestamp": "2026-12-16T03:14:48.925556696Z",
+              "fluc": 2.9
+            },
+            {
+              "timestamp": "2026-12-16T03:17:39.175792184Z",
+              "fluc": 2.6
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375389299Z",
+            "fluc": 2.7
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:14:48.925556696Z",
+            "fluc": 2.9
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:09:53.374301922Z",
+            "fluc": 2.3
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -443,8 +1126,8 @@
         "gear": "",
         "best_time": "20.89",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 8,
+          "fixed_place": 1.95
         },
         "scratch_time": 0,
         "barrier": 5,
@@ -484,25 +1167,47 @@
         "jockey_past_performances": null,
         "trainer_location": "GIFFARD WEST",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          6.5,
+          9.5,
+          7,
+          8
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.37539455Z",
+              "fluc": 6.5
+            },
+            {
+              "timestamp": "2026-12-16T03:11:53.773943622Z",
+              "fluc": 9.5
+            },
+            {
+              "timestamp": "2026-12-16T03:14:50.876311821Z",
+              "fluc": 7
+            },
+            {
+              "timestamp": "2026-12-16T03:17:24.778997572Z",
+              "fluc": 8
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.37539455Z",
+            "fluc": 6.5
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:11:53.773943622Z",
+            "fluc": 9.5
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.37539455Z",
+            "fluc": 6.5
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -519,8 +1224,8 @@
         "gear": "",
         "best_time": "20.68",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 31,
+          "fixed_place": 3.6
         },
         "scratch_time": 0,
         "barrier": 6,
@@ -560,25 +1265,47 @@
         "jockey_past_performances": null,
         "trainer_location": "WILLOW GROVE",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          17,
+          27,
+          35,
+          31
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.375288934Z",
+              "fluc": 17
+            },
+            {
+              "timestamp": "2026-12-16T03:07:39.472881029Z",
+              "fluc": 27
+            },
+            {
+              "timestamp": "2026-12-16T03:15:09.722933178Z",
+              "fluc": 35
+            },
+            {
+              "timestamp": "2026-12-16T03:17:24.779006265Z",
+              "fluc": 31
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375288934Z",
+            "fluc": 17
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:15:09.722933178Z",
+            "fluc": 35
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375288934Z",
+            "fluc": 17
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -595,8 +1322,8 @@
         "gear": "",
         "best_time": "20.52",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 51,
+          "fixed_place": 4.6
         },
         "scratch_time": 0,
         "barrier": 7,
@@ -636,25 +1363,47 @@
         "jockey_past_performances": null,
         "trainer_location": "LARA",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          35,
+          71,
+          41,
+          51
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.37528435Z",
+              "fluc": 35
+            },
+            {
+              "timestamp": "2026-12-16T03:09:53.374311558Z",
+              "fluc": 71
+            },
+            {
+              "timestamp": "2026-12-16T03:14:44.573692656Z",
+              "fluc": 41
+            },
+            {
+              "timestamp": "2026-12-16T03:16:36.630271342Z",
+              "fluc": 51
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.37528435Z",
+            "fluc": 35
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:09:53.374311558Z",
+            "fluc": 71
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.37528435Z",
+            "fluc": 35
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -671,8 +1420,8 @@
         "gear": "",
         "best_time": "20.62",
         "odds": {
-          "fixed_win": 0,
-          "fixed_place": 0
+          "fixed_win": 2.1,
+          "fixed_place": 1.2
         },
         "scratch_time": 0,
         "barrier": 8,
@@ -700,8 +1449,8 @@
           "allocated": "",
           "total": ""
         },
-        "favourite": false,
-        "mover": false,
+        "favourite": true,
+        "mover": true,
         "speedmap": {
           "settling_lengths": 6,
           "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8",
@@ -712,25 +1461,47 @@
         "jockey_past_performances": null,
         "trainer_location": "PAKENHAM",
         "meta": null,
-        "flucs": [],
+        "flucs": [
+          2.5,
+          2.3,
+          2.05,
+          2.1
+        ],
         "scr_time": null,
         "competitor_id": "",
         "ride_guide_exists": false,
         "ride_guide_thumbnail": "",
         "ride_guide_file": "",
         "flucs_with_timestamp": {
-          "last_six": [],
+          "last_six": [
+            {
+              "timestamp": "2026-12-15T22:09:56.375371429Z",
+              "fluc": 2.5
+            },
+            {
+              "timestamp": "2026-12-16T03:11:49.980459849Z",
+              "fluc": 2.3
+            },
+            {
+              "timestamp": "2026-12-16T03:17:22.825049542Z",
+              "fluc": 2.05
+            },
+            {
+              "timestamp": "2026-12-16T03:17:39.175763424Z",
+              "fluc": 2.1
+            }
+          ],
           "open": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375371429Z",
+            "fluc": 2.5
           },
           "high": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-15T22:09:56.375371429Z",
+            "fluc": 2.5
           },
           "low": {
-            "timestamp": "0001-01-01T00:00:00Z",
-            "fluc": 0
+            "timestamp": "2026-12-16T03:17:22.825049542Z",
+            "fluc": 2.05
           },
           "nine_am": {
             "timestamp": "0001-01-01T00:00:00Z",
@@ -741,23 +1512,24 @@
     ],
     "derivatives": null,
     "mover": {
-      "entrant_id": "",
-      "market_name": "",
-      "primary_market": false,
-      "name": "",
+      "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8",
+      "market_name": "Final Field",
+      "primary_market": true,
+      "name": "Sure Prize",
       "is_scratched": false,
       "gear": "",
+      "best_time": "20.62",
       "odds": {
-        "fixed_win": 0,
-        "fixed_place": 0
+        "fixed_win": 2.1,
+        "fixed_place": 1.2
       },
       "scratch_time": 0,
-      "barrier": 0,
-      "runner_number": 0,
-      "prize_money": "",
-      "age": 0,
-      "sex": "",
-      "colour": "",
+      "barrier": 8,
+      "runner_number": 8,
+      "prize_money": "3345",
+      "age": 2,
+      "sex": "B",
+      "colour": "BL/WH",
       "silk_colours": "",
       "silk_url_64x64": "",
       "silk_url_128x128": "",
@@ -766,24 +1538,27 @@
       "jockey": "",
       "apprentice_indicator": "",
       "allowance_weight": "",
-      "owners": "",
-      "country": "",
-      "trainer_name": "",
-      "last_twenty_starts": "",
-      "sire": "",
-      "dam": "",
-      "breeding": "",
+      "owners": "BRAD SANDS",
+      "country": "AUS",
+      "trainer_name": "Frank Toth",
+      "last_twenty_starts": "1455542344",
+      "sire": "SPEED STAR (AUS)",
+      "dam": "BEAR FORCE TWO (AUS)",
+      "breeding": "b SPEED STAR (AUS)-BEAR FORCE TWO (AUS)",
       "weight": {
         "allocated": "",
         "total": ""
       },
       "favourite": false,
-      "mover": false,
-      "speedmap": {},
+      "mover": true,
+      "speedmap": {
+        "settling_lengths": 6,
+        "entrant_id": "5ea9eba9-7e40-4f41-84b6-35bc7459e5d8"
+      },
       "form_indicators": null,
       "past_performances": null,
       "jockey_past_performances": null,
-      "trainer_location": ""
+      "trainer_location": "PAKENHAM"
     },
     "big_bets": null,
     "live_bets": null,
